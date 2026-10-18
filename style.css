@@ -2,7 +2,7 @@
 
 :root {
   --bg: #636d3dfe;
-  --bg_accent:#43493fc9;
+  --bg_accent:#43493ff6;
   --surface: #efefef;
   --surface-text: #111111;
   --ink: #ffffff;
@@ -19,6 +19,8 @@ body {
   min-height: 100vh;
   display: flex;
   justify-content: center;
+  background: linear-gradient(to top, var(--bg), var(--bg), var(--bg_accent));
+  background-attachment: fixed;
 }
 
 /* #loader {
@@ -54,7 +56,6 @@ body {
 #page {
   opacity: 1;
   transition: opacity 2s ease;
-  background: linear-gradient(to top, var(--bg), var(--bg), var(--bg_accent));
 }
 #page.visible{
   opacity: 1;
@@ -395,4 +396,11 @@ body {
 .fa-brands{
   font-size: 24px;
   color: black;
+}
+@media (min-width: 900px) {
+  :root { --max-width: 480px; }
+  .page { padding-top: 88px; }
+  .avatar-wrap, .avatar { width: 120px; height: 120px; }
+  .name { font-size: 1.8rem; }
+  .bio { max-width: 400px; font-size: 1rem; }
 }
